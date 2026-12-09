@@ -14,7 +14,6 @@
 - 📖 Majoring in Computer Science and Technology at UCAS
 - 🌱 Currently learning: Vision-Guided Robotic Grasping, VLA, World Models & AI Agents
 - 💪 Fitness enthusiast | 📺 Anime lover | 🎮 Visual novel & rhythm game player
-- 🎸 Currently obsessed with BanG Dream! 🎵
 
 ---
 
@@ -42,9 +41,9 @@
 
 ## 🎵 Currently Vibing To
 
-> 🎧 BanG Dream! - Poppin' Party / Roselia / Millsage
+> 🎧 時の魔法 / 心はいつもあなたのそばに
 > 
-> 🎮 素晴らしき日々～不連続存在～ / WHITE ALBUM2
+> 🎮 素晴らしき日々～不連続存在～ / WHITE ALBUM2 / 白昼夢の青写真
 
 ---
 
